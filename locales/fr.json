@@ -39,7 +39,7 @@
     "documents": "Fiches de réglage",
     "interface": "Langues de l’interface",
     "license": "Licence",
-    "offlineLicense": "Activation hors ligne · Essai de 3 jours",
+    "offlineLicense": "Activation hors ligne · Essai de 7 jours",
     "beforeStart": "AVANT DE COMMENCER",
     "footer": "Profil. Processus. Programme.",
     "list": "Toutes les fonctions de cette section",
@@ -174,7 +174,7 @@
         "Interfaces en anglais, arabe, allemand, français et italien",
         "Mise en page arabe de droite à gauche, thèmes clair et sombre et préférences enregistrées",
         "Panneaux d’édition redimensionnables et commandes de dessin au clavier",
-        "Activation hors ligne, licences temporaires ou perpétuelles et essai de 3 jours",
+        "Activation hors ligne, licences temporaires ou perpétuelles et essai de 7 jours",
         "Menu d’aide avec informations sur l’application et gestion de la licence"
       ]
     }
@@ -223,7 +223,7 @@
     ],
     [
       "Comment fonctionne l’activation ?",
-      "L’application Windows propose une activation hors ligne liée à l’appareil et un essai de 3 jours. La mise en place de l’essai peut nécessiter les droits administrateur une seule fois. Pour les licences : Bendorithm@gmail.com."
+      "L’application Windows propose une activation hors ligne liée à l’appareil et un essai de 7 jours. La mise en place de l’essai peut nécessiter les droits administrateur une seule fois. Pour les licences : Bendorithm@gmail.com."
     ],
     [
       "Les mises à jour viendront-elles de GitHub ?",

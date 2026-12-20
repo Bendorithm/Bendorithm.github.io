@@ -39,7 +39,7 @@
     "documents": "Schede di attrezzaggio",
     "interface": "Lingue dell’interfaccia",
     "license": "Licenza",
-    "offlineLicense": "Attivazione offline · Prova di 3 giorni",
+    "offlineLicense": "Attivazione offline · Prova di 7 giorni",
     "beforeStart": "PRIMA DI INIZIARE",
     "footer": "Profilo. Processo. Programma.",
     "list": "Tutte le funzioni di questa sezione",
@@ -174,7 +174,7 @@
         "Interfacce in inglese, arabo, tedesco, francese e italiano",
         "Layout arabo da destra a sinistra, temi chiaro e scuro e preferenze salvate",
         "Pannelli dell’editor ridimensionabili e comandi di disegno da tastiera",
-        "Attivazione offline, licenze a tempo o perpetue e prova di 3 giorni",
+        "Attivazione offline, licenze a tempo o perpetue e prova di 7 giorni",
         "Menu di aiuto con informazioni sull’applicazione e gestione della licenza"
       ]
     }
@@ -223,7 +223,7 @@
     ],
     [
       "Come funziona l’attivazione?",
-      "L’applicazione Windows supporta l’attivazione offline legata al dispositivo e una prova di 3 giorni. La configurazione della prova potrebbe richiedere i diritti di amministratore una sola volta. Per le licenze: Bendorithm@gmail.com."
+      "L’applicazione Windows supporta l’attivazione offline legata al dispositivo e una prova di 7 giorni. La configurazione della prova potrebbe richiedere i diritti di amministratore una sola volta. Per le licenze: Bendorithm@gmail.com."
     ],
     [
       "Gli aggiornamenti arriveranno da GitHub?",

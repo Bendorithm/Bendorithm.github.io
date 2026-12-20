@@ -39,7 +39,7 @@
     "documents": "Setup sheets",
     "interface": "Interface",
     "license": "License",
-    "offlineLicense": "Offline activation · 3-day trial",
+    "offlineLicense": "Offline activation · 7-day trial",
     "beforeStart": "BEFORE YOU START",
     "footer": "Profile. Process. Program.",
     "list": "Everything in this section",
@@ -174,7 +174,7 @@
         "English, Arabic, German, French and Italian interfaces",
         "Arabic right-to-left layout, Light / Dark themes and saved appearance",
         "Resizable editor panels and keyboard drawing commands",
-        "Offline activation, time-limited / lifetime licenses and a 3-day trial",
+        "Offline activation, time-limited / lifetime licenses and a 7-day trial",
         "Help menu with application information and license management"
       ]
     }
@@ -223,7 +223,7 @@
     ],
     [
       "How does activation work?",
-      "The Windows application supports offline, device-bound activation and a 3-day trial. Trial setup may require administrator permission once. Contact Bendorithm@gmail.com for licensing."
+      "The Windows application supports offline, device-bound activation and a 7-day trial. Trial setup may require administrator permission once. Contact Bendorithm@gmail.com for licensing."
     ],
     [
       "Will updates come from GitHub?",

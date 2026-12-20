@@ -39,7 +39,7 @@
     "documents": "Einrichtblätter",
     "interface": "Oberflächensprachen",
     "license": "Lizenz",
-    "offlineLicense": "Offline-Aktivierung · 3 Tage testen",
+    "offlineLicense": "Offline-Aktivierung · 7 Tage testen",
     "beforeStart": "VOR DEM START",
     "footer": "Profil. Ablauf. Programm.",
     "list": "Alle Funktionen dieses Bereichs",
@@ -174,7 +174,7 @@
         "Oberflächen auf Englisch, Arabisch, Deutsch, Französisch und Italienisch",
         "Arabisches Layout von rechts nach links, helles und dunkles Design sowie gespeicherte Darstellung",
         "Editorbereiche mit veränderbarer Größe und Zeichenbefehle per Tastatur",
-        "Offline-Aktivierung, befristete oder unbefristete Lizenzen und 3 Tage Testzeit",
+        "Offline-Aktivierung, befristete oder unbefristete Lizenzen und 7 Tage Testzeit",
         "Hilfemenü mit Anwendungsinformationen und Lizenzverwaltung"
       ]
     }
@@ -223,7 +223,7 @@
     ],
     [
       "Wie funktioniert die Aktivierung?",
-      "Die Windows-Anwendung unterstützt eine gerätegebundene Offline-Aktivierung und eine dreitägige Testversion. Zum Einrichten der Testversion sind eventuell einmalig Administratorrechte nötig. Lizenzkontakt: Bendorithm@gmail.com."
+      "Die Windows-Anwendung unterstützt eine gerätegebundene Offline-Aktivierung und eine siebentägige Testversion. Zum Einrichten der Testversion sind eventuell einmalig Administratorrechte nötig. Lizenzkontakt: Bendorithm@gmail.com."
     ],
     [
       "Kommen Updates von GitHub?",
