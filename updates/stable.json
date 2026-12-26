@@ -1,13 +1,13 @@
 {
-  "version": "1.0.1",
-  "notes": "# Bendorithm 1.0.1 Beta\n\nWindows x64 · Evaluation release\n\n- The free trial now lasts seven days from the original trial start. Updating does not restart the trial.\n- Reverse the start of a calculated profile from the Drawing tab. The sides are renumbered from the opposite end, with the outline kept in place. The program is recalculated and a new check is requested. Undo restores the previous direction.\n- Apply an operating alternative without moving an unchanged drawing when another drawing already overlaps it in the project.\n- Batch Export now appears in multi-drawing projects when at least one complete drawing has a current passing check. Eligibility is still checked separately for PDF and BEP.\n- Includes fixes to PDF saving and project editing.\n\nExisting installations can download the update automatically. Save your work before approving installation. For a new installation, download Bendorithm-Setup.exe. Microsoft Edge WebView2 Runtime is required.\n\nThe update package has a Bendorithm update signature. Windows may show an unknown publisher warning because the installer does not have an Authenticode certificate.\n\nA sampled collision check does not establish safe physical operation. Verify tooling, clearances and machine settings before use.",
-  "pub_date": "2026-12-20T22:31:26.000Z",
+  "version": "1.0.2",
+  "notes": "# Bendorithm 1.0.2 Beta\n\nWindows x64 · Evaluation release\n\n- The application and installer now use generic build paths to keep personal Windows profile names out of the distributed files.\n- Setup can resume certain interrupted upgrades when the original backups and the new files match. Retry with the same installer. If setup cannot verify the files, it stops and preserves the recovery data.\n- The editor now aligns the inspector tabs with the adjacent view controls on desktop.\n\nFor a new installation, download Bendorithm-Setup.exe. Microsoft Edge WebView2 Runtime is required. The seven-day trial starts on first use and does not restart when you update.\n\nExisting installations can download the update automatically. Save your work before approving installation.\n\nThe package is signed for the Bendorithm updater. Windows may show an unknown publisher warning because the installer does not have an Authenticode certificate.\n\nA sampled collision check does not establish safe physical operation. Verify tooling, clearances and machine settings before use.",
+  "pub_date": "2026-12-26T08:49:59.000Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Bendorithm/Bendorithm.github.io/releases/download/v1.0.1/Bendorithm-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSkNzTXNKd3ZWanc3TVJqQWh5a2U3bUkrRjJSRHpXWHlIRTJ6VERJdGd4b0R3djdpZ2t4eE5iMXM4dW9tZ3dtUm5Bb0dVS0FlcFdDQlhSUzUyUHIrcFdoeXdxdWdKUmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA1NjMzCWZpbGU6QmVuZG9yaXRobS1TZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpuK2J2S1NYdkkycnduQ2VCUFNtMUFvR0dRYThkWVZ5dDczSXVMV1NjeGxtVGJzeXdxVk1GQnV3NFkyTGsxSm5iMnBXWEpjQmNsNFkrY0lNc1VKOW1Bdz09Cg==",
-      "sha256": "00373149d5924130a75929b3df2fc44f5248135c25055d73c2c42a31c17a5bca",
-      "bytes": 37557760
+      "url": "https://github.com/Bendorithm/Bendorithm.github.io/releases/download/v1.0.2/Bendorithm-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSkNzTXNKd3ZWano5VWZLbklHeGNvRk5oU25EenRwTXNWME9iSEF1V2t4SEcwU3dKY0k1bjR4M2k4aThKK1hzYU1oSjQvNDNrRnVsSnk5M0VLdXR2UU5oOVNEa1JuMEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcxOTE4CWZpbGU6QmVuZG9yaXRobS1TZXR1cC5leGUJdmVyc2lvbjoxLjAuMgo3Snl4MGpjOWVGOFkrL1VzK3RDTTdDSFBKaDc1MHM5Sk9rVzNvZndyOU5nVkIybCtqOHk0dzZqU0JZV0RmYjhpc0ZPcGlJMk9jWDkya0dIV3pXZ05BQT09Cg==",
+      "sha256": "b40c5b637dd6a0a4ff6ec52d7f40367ea1b65ca21836642341ffaf0ce30f17fc",
+      "bytes": 37580800
     }
   }
 }
